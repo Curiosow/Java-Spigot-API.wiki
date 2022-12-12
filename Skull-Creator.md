@@ -1,3 +1,4 @@
+# You can have custom heads for your menus.
 ***
 `inv.setItem(26, SkullCreator.itemWithBase64("§3§lFriends", SkullCreator.createSkull(), "INSERT HERE"));`
 ***
