@@ -1,0 +1,4 @@
+***
+`inv.setItem(26, SkullCreator.itemWithBase64("§3§lFriends", SkullCreator.createSkull(), "INSERT HERE"));`
+***
+Replace 'INSERT HERE' with the hash code of a head found on this site.
