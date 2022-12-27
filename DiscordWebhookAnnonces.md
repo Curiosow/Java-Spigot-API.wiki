@@ -2,7 +2,7 @@
 ***
 You have to get the token of the Webhook present on the Discord as shown in the screenshot below.
 
-![Just like this.](https://github.com/Curiosow/Java-Spigot-API/blob/main/SCREENSHOTS/discord webhook.png?raw=true)
+![Just like this.](https://github.com/Curiosow/Java-Spigot-API/blob/main/SCREENSHOTS/discordwebhook.png?raw=true)
 ***
 `DiscordWebhookAnnonces.execute("16711680", "Hello Discord!");`
 ***
