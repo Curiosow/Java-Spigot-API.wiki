@@ -5,7 +5,6 @@
 However, you have to put your GUIs this way in your code.
 ***
 `public class game implements OpenOtherGUI.OpenNewGUI
-
 {
     @Override
     public void executeFunction(Player p)
