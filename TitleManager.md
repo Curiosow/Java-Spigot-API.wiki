@@ -1,10 +1,10 @@
 # TitleManager allows you to make texts in title, subtitles and even in the Action Bar.
 ***
-`TitleManager.sendSubTitle("§eThis is my subtitle.", player, 25, 50, 25);`
+`TitleManager.sendSubTitle("§eThis is my subtitle.", player, 25, 50, 25);
 
-`TitleManager.sendTitle("§6This is my title.", player, 25, 50, 25);`
+TitleManager.sendTitle("§6This is my title.", player, 25, 50, 25);
 
-`TitleManager.sendActionBar(player, "You can see this message.");`
+TitleManager.sendActionBar(player, "You can see this message.");`
 ***
 It is important to know that if you want to put that a subtitle, you must imperatively put a title, leave empty in the text.
 
