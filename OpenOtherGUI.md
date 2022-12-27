@@ -3,7 +3,7 @@
 `OpenOtherGUI.OpenAnOtherGUI(p, new game());`
 ***
 However, you have to put your GUIs this way in your code.
-***
+
 ```
 public class game implements OpenOtherGUI.OpenNewGUI
 {
