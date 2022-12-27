@@ -15,5 +15,6 @@ However, you have to put your GUIs this way in your code.
 
         p.openInventory(inv);
     }
-}```
+}
+```
 ***
