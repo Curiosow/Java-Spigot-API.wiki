@@ -1,0 +1,1 @@
+TitleManager allows you to make texts in title, subtitles and even in the Action Bar.
